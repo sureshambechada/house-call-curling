@@ -1,1 +1,18 @@
-<!doctype html><title>House Call</title>
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="House Call: A Curling Duel — a top-down curling game for keyboard and mouse. Draw, take out and sweep your way through six ends.">
+  <title>House Call — A Curling Duel</title>
+  <link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+  <main class="stage">
+    <canvas id="game" width="1280" height="720" tabindex="0" aria-label="House Call: A Curling Duel. A top-down curling sheet with the house at the top. You are Crimson against Fjord. Move the mouse to aim, drag down for weight, A and D switch curl, Space throws, hold Space or right mouse to sweep."></canvas>
+    <p id="status" class="sr-only" role="status" aria-live="polite"></p>
+    <noscript>House Call needs JavaScript enabled to draw the curling sheet.</noscript>
+  </main>
+  <script type="module" src="./src/main.js"></script>
+</body>
+</html>
